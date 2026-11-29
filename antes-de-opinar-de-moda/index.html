@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antes de opinar de moda, tenés que saber esto · @sofi.larra</title>
+<meta name="description" content="Libros, documentales y una serie para entender de verdad el mundo de la moda. 20 recomendaciones de @sofi.larra.">
+<meta name="author" content="Sofía Larraggione (@sofi.larra)">
+<meta property="og:title" content="Antes de opinar de moda, tenés que saber esto">
+<meta property="og:description" content="20 recomendaciones: libros, documentales y una serie para entender la moda. Por @sofi.larra.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6efe4; --ink:#1b1b1b; --gold:#b08a45; --muted:#6b6257; --text:#333; --line:#e3d8c6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .serif{font-family:Cardo,Georgia,serif}
+  .wrap{max-width:720px;margin:0 auto;padding:0 24px}
+
+  /* Portada */
+  .cover{min-height:100vh;min-height:100svh;display:flex;padding:24px}
+  .frame{flex:1;border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:-8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:48px 24px 40px}
+  .kicker{font-weight:500;color:var(--gold);font-size:11px;letter-spacing:.45em;text-transform:uppercase}
+  .cover h1{font-family:Cardo,serif;font-weight:400;font-style:italic;color:var(--ink);font-size:clamp(40px,9vw,64px);line-height:1.08}
+  .cover h1 b{display:block;font-style:normal;font-weight:700;color:var(--gold)}
+  .cover h1 small{display:block;font-size:.62em;margin-top:6px}
+  .sub{color:var(--muted);font-size:15px;margin-top:28px}
+  .count{color:var(--gold);font-weight:500;font-size:13px;margin-top:22px}
+  .follow{font-family:Cardo,serif;font-style:italic;color:var(--ink);font-size:17px;margin-top:40px;line-height:1.5}
+  .handle{font-family:Cardo,serif;font-weight:700;color:var(--gold);font-size:28px;text-decoration:none;display:inline-block;margin-top:6px}
+  .handle:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .quiet{font-family:Cardo,serif;font-style:italic;color:var(--muted);font-size:15px}
+
+  /* Barra superior */
+  .bar{position:sticky;top:0;z-index:5;background:rgba(246,239,228,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px;font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+  .bar nav{display:flex;gap:18px}
+  .bar a{text-decoration:none}
+  .bar a:hover{color:var(--ink)}
+
+  /* Secciones */
+  section{padding:64px 0 24px}
+  .sec-title{font-family:Cardo,serif;font-weight:700;color:var(--ink);font-size:clamp(32px,6vw,40px);line-height:1.1}
+  .sec-sub{font-family:Cardo,serif;font-style:italic;color:var(--muted);font-size:17px;margin-top:4px}
+  ol.items{list-style:none;margin-top:28px}
+  .item{display:grid;grid-template-columns:64px 1fr;gap:4px 12px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .num{font-family:Cardo,serif;font-style:italic;color:var(--gold);font-size:36px;line-height:1;padding-top:14px}
+  .meta{font-weight:500;color:var(--gold);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+  .item h3{font-family:Cardo,serif;font-weight:700;color:var(--ink);font-size:22px;line-height:1.2;margin:2px 0 6px}
+  .item p{font-size:14.5px}
+
+  .where{margin-top:40px;padding:24px 26px;border:1px solid var(--line);background:#fbf7f0}
+  .where h3{font-family:Cardo,serif;font-weight:700;color:var(--ink);font-size:24px;margin-bottom:6px}
+  .where p{font-size:15px}
+
+  /* Cierre */
+  .closing{text-align:center;padding:96px 0 40px}
+  .closing h2{font-family:Cardo,serif;font-weight:400;font-style:italic;color:var(--ink);font-size:clamp(36px,8vw,52px);line-height:1.1}
+  .closing h2 b{display:block;font-style:normal;font-weight:700;color:var(--gold)}
+  .closing .lead{max-width:560px;margin:22px auto 0;font-size:15.5px}
+  .closing ol.items{text-align:left}
+  .closing .end{margin-top:48px}
+  footer{text-align:center;color:var(--muted);font-size:11px;padding:32px 0 48px}
+
+  @media (max-width:560px){
+    .item{grid-template-columns:44px 1fr}
+    .num{font-size:28px}
+    .bar nav{display:none}
+  }
+  @media print{
+    .bar{display:none}
+    .cover{min-height:auto;height:100vh;page-break-after:always}
+    section{page-break-inside:avoid}
+    .item{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="frame">
+    <div class="kicker">Una serie de @sofi.larra</div>
+    <div>
+      <h1>Antes de opinar <b>de moda</b> <small>tenés que saber esto</small></h1>
+      <p class="sub">Libros, documentales y una serie<br>para entender de verdad este mundo</p>
+      <p class="count">20 recomendaciones</p>
+      <p class="follow">Cada semana subo tres recomendaciones nuevas.<br>Seguime para no perderte la próxima lista:</p>
+      <a class="handle" href="https://www.instagram.com/sofi.larra/" target="_blank" rel="noopener">@sofi.larra</a>
+    </div>
+    <p class="quiet">Tranqui amor, no sos la única.</p>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <span>Antes de opinar de moda, tenés que saber esto</span>
+    <nav><a href="#libros">Libros</a><a href="#documentales">Documentales</a><a href="#serie">Serie</a><a href="https://www.instagram.com/sofi.larra/" target="_blank" rel="noopener">@sofi.larra</a></nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="libros">
+    <h2 class="sec-title">Libros</h2>
+    <p class="sec-sub">Para leer con mate y entender cómo funciona la industria por dentro.</p>
+    <ol class="items">
+      <li class="item"><span class="num">01</span><div><div class="meta">Libro · Dana Thomas</div><h3>Gods and Kings</h3><p>Las vidas paralelas de Alexander McQueen y John Galliano, y cómo la industria que los llevó al altar como genios fue también la que los dejó caer en sus peores momentos. Muestra el costo real de sostener la etiqueta.</p></div></li>
+      <li class="item"><span class="num">02</span><div><div class="meta">Libro · Sara Gay Forden</div><h3>House of Gucci</h3><p>Cómo Gucci casi desaparece por una pelea familiar que terminó con el asesinato de Maurizio Gucci. Un escándalo familiar y de la moda. Inspiró la película protagonizada por Lady Gaga.</p></div></li>
+      <li class="item"><span class="num">03</span><div><div class="meta">Libro · Justine Picardie</div><h3>Coco Chanel: The Legend and the Life</h3><p>La Chanel real, con sus contradicciones incluidas, como su relación con un oficial nazi durante la ocupación francesa. La mujer que inventó la libertad en la ropa femenina también tuvo su lado oscuro.</p></div></li>
+      <li class="item"><span class="num">04</span><div><div class="meta">Libro · Alicia Drake</div><h3>The Beautiful Fall</h3><p>La rivalidad entre Yves Saint Laurent y Karl Lagerfeld en el París de los 70, cuando la moda era un club cerrado de celos, acceso y genio puro. Explica cómo esa competencia armó las reglas del lujo que seguimos usando.</p></div></li>
+      <li class="item"><span class="num">05</span><div><div class="meta">Libro · Teri Agins</div><h3>The End of Fashion</h3><p>Cómo la moda dejó de ser un puñado de diseñadores geniales y se convirtió en una industria de marketing gigante. Por qué hoy una marca de lujo vende más perfumes y carteras que ropa de pasarela.</p></div></li>
+      <li class="item"><span class="num">06</span><div><div class="meta">Libro · Dana Thomas</div><h3>Deluxe: How Luxury Lost Its Luster</h3><p>Una investigación sobre cómo las marcas de lujo dejaron de fabricar con las manos que las hicieron famosas y empezaron a tercerizar todo para vender el mismo bolso a millones de personas.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="documentales">
+    <h2 class="sec-title">Documentales</h2>
+    <p class="sec-sub">Para ver el trabajo, el genio y el costo que hay detrás de cada marca.</p>
+    <ol class="items">
+      <li class="item"><span class="num">07</span><div><div class="meta">Documental · Ralph Lauren</div><h3>Very Ralph</h3><p>Un tipo que nunca supo dibujar ni coser y aun así entendió antes que nadie que no vendía ropa, vendía un estilo.</p></div></li>
+      <li class="item"><span class="num">08</span><div><div class="meta">Documental · Raf Simons en Dior</div><h3>Dior and I</h3><p>Las semanas de Raf Simons para presentar su primera colección en Dior. Ves el proceso real de un atelier: manos que bordan durante días y la angustia de llegar a tiempo.</p></div></li>
+      <li class="item"><span class="num">09</span><div><div class="meta">Documental · Yves Saint Laurent y Pierre Bergé</div><h3>L'Amour Fou</h3><p>El más íntimo de todos. Cómo se sostiene un imperio de lujo cuando el genio de atrás se está desmoronando, y quién queda para sostenerlo.</p></div></li>
+      <li class="item"><span class="num">10</span><div><div class="meta">Documental · André Leon Talley</div><h3>The Gospel According to André</h3><p>El editor de Vogue que definió durante décadas qué era elegante y qué no. La parte humana detrás de uno de los ojos más importantes de la industria.</p></div></li>
+      <li class="item"><span class="num">11</span><div><div class="meta">Documental · El diseñador americano</div><h3>Halston</h3><p>No es solo el ascenso: es ver cómo perdió el control de su propio nombre cuando una corporación se lo compró.</p></div></li>
+      <li class="item"><span class="num">12</span><div><div class="meta">Documental · Anna Wintour y Vogue</div><h3>The September Issue</h3><p>El armado del número de septiembre de Vogue, el más importante del año. Ves la pelea entre lo creativo y lo comercial, y a una editora peleando por un centímetro de una foto.</p></div></li>
+      <li class="item"><span class="num">13</span><div><div class="meta">Documental · Alexander McQueen</div><h3>McQueen</h3><p>Cómo un diseñador pudo meter su propia historia dentro de una colección, y por qué eso lo hizo distinto a todos los demás.</p></div></li>
+      <li class="item"><span class="num">14</span><div><div class="meta">Documental · Editora de Harper's Bazaar</div><h3>Diana Vreeland: The Eye Has to Travel</h3><p>La mujer que inventó la idea de que un editor no reporta tendencias: las imagina antes de que existan.</p></div></li>
+      <li class="item"><span class="num">15</span><div><div class="meta">Documental · Fotógrafo de moda en la calle</div><h3>Bill Cunningham New York</h3><p>Un hombre que fotografió la moda en la calle, sin plata ni estatus y casi como un monje. Para él la ropa no era prestigio, era pura alegría de mirar.</p></div></li>
+      <li class="item"><span class="num">16</span><div><div class="meta">Documental · Valentino Garavani</div><h3>Valentino: The Last Emperor</h3><p>Los últimos años de Valentino al frente de su marca. Ves la alta costura en tiempo real, cosida a mano durante días, y el choque entre el mundo del artista y el de los inversores.</p></div></li>
+      <li class="item"><span class="num">17</span><div><div class="meta">Documental · Maison Martin Margiela</div><h3>Martin Margiela: In His Own Words</h3><p>El diseñador que jamás mostró su cara, con su equipo vestido de blanco. Enseña que una marca puede ser un concepto y no solo un hombre famoso.</p></div></li>
+      <li class="item"><span class="num">18</span><div><div class="meta">Documental · Vivienne Westwood</div><h3>Westwood: Punk, Icon, Activist</h3><p>Cómo una tienda punk en Londres terminó cambiando la forma de vestir. Enseña que la moda también puede ser protesta.</p></div></li>
+      <li class="item"><span class="num">19</span><div><div class="meta">Documental · Franca Sozzani, Vogue Italia</div><h3>Franca: Chaos and Creation</h3><p>La directora de Vogue Italia que en 2008 dedicó un número entero a modelos negras cuando casi no existían. Una revista no solo muestra tendencias: decide de qué se habla.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="serie">
+    <h2 class="sec-title">Serie</h2>
+    <p class="sec-sub">Para cerrar con drama.</p>
+    <ol class="items">
+      <li class="item"><span class="num">20</span><div><div class="meta">Serie · Gianni y Donatella Versace</div><h3>American Crime Story: The Assassination of Gianni Versace</h3><p>Más que un policial: cómo Gianni Versace convirtió el lujo en espectáculo y cómo su hermana Donatella tuvo que sostener la marca después de perderlo.</p></div></li>
+    </ol>
+    <div class="where">
+      <h3>¿Dónde verlos?</h3>
+      <p>Las plataformas cambian según el país. Buscá cada título en <a href="https://www.justwatch.com/" target="_blank" rel="noopener">JustWatch.com</a> y te dice dónde verlo, alquilarlo o comprarlo en el tuyo. Los libros los encontrás en tu librería online favorita.</p>
+    </div>
+  </section>
+
+  <section class="closing" id="quedate">
+    <h2>Si llegaste hasta acá, <b>quedate</b></h2>
+    <p class="lead">Esta lista salió de una serie de videos de mi perfil, pero la moda es muchísimo más que tres recomendaciones por semana. Hay todo un mundo para entender, y me encantaría recorrerlo con ustedes.</p>
+    <ol class="items">
+      <li class="item"><span class="num">01</span><div><h3>Seguime en Instagram</h3><p>Cada semana subo tres recomendaciones nuevas de libros, películas y documentales. Si me seguís, no te perdés ninguna.</p></div></li>
+      <li class="item"><span class="num">02</span><div><h3>Mirá mis otros videos</h3><p>Hablo de moda desde lo histórico, lo analítico y lo cultural: de dónde viene cada marca, quién está detrás y por qué nos vestimos como nos vestimos. Hay mucho más en mi perfil.</p></div></li>
+      <li class="item"><span class="num">03</span><div><h3>Sumate a la conversación</h3><p>Contame en los comentarios cuál viste, cuál te sorprendió y qué querés que recomiende en la próxima serie. Y si ves alguno, etiquetame en tus stories: me encanta leerlos.</p></div></li>
+    </ol>
+    <div class="end">
+      <a class="handle" href="https://www.instagram.com/sofi.larra/" target="_blank" rel="noopener">@sofi.larra</a>
+      <p class="quiet">Nos vemos en el próximo video.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>Sofía Larraggione · @sofi.larra</footer>
+
+</body>
+</html>
