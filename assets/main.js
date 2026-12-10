@@ -1,4 +1,4 @@
-/* Sofia Larraggione — Portfolio editorial · v3.15 */
+/* Sofia Larraggione — Portfolio editorial · v3.16 */
 (() => {
   const d = document, b = d.body, $ = (s, c = d) => c.querySelector(s), $$ = (s, c = d) => [...c.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -16,7 +16,7 @@
     'm.kick': 'Section one', 'm.kick2': 'Modeling — fashion, editorial and campaigns', 'm.title': 'Model', 'm.h': 'Measurements',
     'm.sub': 'Natural on-camera presence for fashion, editorial, e-commerce and campaigns. Based in Madrid, available worldwide. Represented by Zerek agency.',
     'm.h1': 'Height', 'm.h2': 'Bust', 'm.h3': 'Waist', 'm.h4': 'Hips', 'm.h5': 'Shoes (EU)', 'm.note': 'Unretouched polas',
-    'pol.r': 'Natural · no make-up · no retouching', 'pol.s': 'as I am', 'pol.c': 'Height 1.66 m · Bust 90 · Waist 70 · Hips 100 · Shoes 38 EU',
+    'pol.r': 'Natural · no make-up · no retouching', 'pol.s': 'as I am', 'pol.c': 'Height 1.65 m · Bust 90 · Waist 70 · Hips 100 · Shoes 38 EU',
     'test.r': 'Pose, expression and movement', 'ed.l': 'Editorial projects', 'ed.hint': 'Hover or tap the book to turn the page', 'be.r': 'Close-up · real skin, gloss', 'pol.h': 'Polas',
     'ed.1': 'Pink &amp; cherries · pearls, backstage', 'ed.2': 'Studio · denim, white backdrop', 'ed.3': 'Mallorca · sun, stone, sea', 'ed.4': 'Swimwear · garden, warm light',
     'ed.5': 'Beauty · glow, graphic liner', 'ed.6': 'Colour · print, flash', 'ed.7': '', 'cc.pill': 'Fashion · Luxury →', 'cc.f1': 'Style with history', 'cc.kick': 'Section two — Content creation',
@@ -43,7 +43,7 @@
     'fo.5h': 'Voice', 'fo.5': 'vocal technique, projection and interpretive nuance.', 'fo.f': 'Training',
     'sk.h': 'Skills —<span>additional.</span>', 'sk.1': 'Contemporary dance', 'sk.2': 'Theatre improvisation', 'sk.3': 'Puppetry', 'sk.4': 'Swimming', 'sk.5': 'Modeling',
     'sk.f': 'Available: worldwide', 'sk.q': '“a new artistic awakening”',
-    'ct.k': 'Collaborations · Castings · Campaigns', 'ct.h': 'Let’s talk', 'ct.t': 'Phone', 'ct.m': 'Agency: Zerek · Based in Madrid · Available worldwide', 'ag.c': 'Represented by Zerek', 'au.co': 'Colombia', 'ct.back': 'Choose another section ↑'
+    'ct.k': 'Collaborations · Castings · Campaigns', 'ct.h': 'Let’s talk', 'ct.t': 'Phone', 'ct.m': 'Based in Madrid · Available worldwide', 'ct.ag': 'Agency: Zerek (@zerek_studio)', 'ag.c': 'Represented by', 'au.co': 'Colombia', 'ct.back': 'Choose another section ↑'
   };
   const ES = {};
   const nodes = $$('[data-i18n]');
