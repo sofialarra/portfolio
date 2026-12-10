@@ -1,4 +1,4 @@
-/* Sofia Larraggione — Portfolio editorial · v3.14 */
+/* Sofia Larraggione — Portfolio editorial · v3.15 */
 (() => {
   const d = document, b = d.body, $ = (s, c = d) => c.querySelector(s), $$ = (s, c = d) => [...c.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -14,7 +14,7 @@
     'c.content': 'Content', 'c.content.l': 'Media kit · Audience · Beauty',
     'c.act': 'Actress', 'c.act.l': 'CV · Training · Experience', 'pick.all': 'See full portfolio',
     'm.kick': 'Section one', 'm.kick2': 'Modeling — fashion, editorial and campaigns', 'm.title': 'Model', 'm.h': 'Measurements',
-    'm.sub': 'Natural on-camera presence for fashion, editorial, e-commerce and campaigns. Based in Madrid, available worldwide.',
+    'm.sub': 'Natural on-camera presence for fashion, editorial, e-commerce and campaigns. Based in Madrid, available worldwide. Represented by Zerek agency.',
     'm.h1': 'Height', 'm.h2': 'Bust', 'm.h3': 'Waist', 'm.h4': 'Hips', 'm.h5': 'Shoes (EU)', 'm.note': 'Unretouched polas',
     'pol.r': 'Natural · no make-up · no retouching', 'pol.s': 'as I am', 'pol.c': 'Height 1.66 m · Bust 90 · Waist 70 · Hips 100 · Shoes 38 EU',
     'test.r': 'Pose, expression and movement', 'ed.l': 'Editorial projects', 'ed.hint': 'Hover or tap the book to turn the page', 'be.r': 'Close-up · real skin, gloss', 'pol.h': 'Polas',
@@ -22,7 +22,7 @@
     'ed.5': 'Beauty · glow, graphic liner', 'ed.6': 'Colour · print, flash', 'ed.7': '', 'cc.pill': 'Fashion · Luxury →', 'cc.f1': 'Style with history', 'cc.kick': 'Section two — Content creation',
     'cc.h': 'Fashion, style &amp; <em>luxury</em> culture',
     'cc.lede': 'Argentine actress, model and content creator based in Madrid. I share fashion through opinion and recommendation: my own styling, style analysis and historical facts about luxury fashion.',
-    'cc.ig': 'Instagram — Jul 21 to Oct 18, 2026 (90 days)', 'st.1': 'Followers', 'st.1s': '+34.5% in 90 days', 'st.2': 'Views', 'st.2s': '98.7K in the last 30 days', 'st.3': 'Accounts reached', 'st.3s': 'Unique viewers', 'st.4': 'Interactions', 'st.4s': 'Likes, comments, shares', 'st.5': 'Views from non-followers', 'st.5s': 'Reaches beyond her community', 'st.6': 'New followers', 'st.6s': '4.1K profile visits', 'se.k': 'Signature series', 'se.p': 'Her strongest format: fashion history, facts and context before giving an opinion. Since September it has driven the account’s growth.', 'se.1': 'Plays', 'se.2': 'Likes', 'se.3': 'Shares', 'au.fm': 'Formats', 'au.st': 'Stories', 'au.po': 'Posts', 'vd.h': 'Latest videos', 'vd.r': 'Tap to play', 'vd.open': 'Watch on Instagram', 'r.h': 'Most viewed reels', 'r.h2': 'Last year · plays', 'r.l5': 'Comedy', 'r.cta': 'Watch reels on Instagram', 'lf.h': 'Beauty &amp; lifestyle', 'ex.h': 'Expressive range', 'ex.h2': 'One face, three registers', 'r.l1': '73K likes', 'r.l2': '1.2K comments', 'r.l3': '4.3K likes', 'r.l4': '1.6K likes',
+    'cc.ig': 'Instagram — last 90 days (as of Dec 9, 2026)', 'st.1': 'Followers', 'st.1s': '+21% since October', 'st.2': 'Views', 'st.2s': '113.2K in the last 30 days', 'st.3': 'New followers', 'st.3s': 'In the last 30 days', 'st.4': 'Interactions', 'st.4s': 'Likes, comments, saves, shares', 'st.5': 'Top reel views', 'st.5s': '7.6K interactions · Nov 2026', 'st.6': 'Posts', 'st.6s': 'About 5 per week', 'se.k': 'Signature series', 'se.p': 'Her strongest format: fashion history, facts and context before giving an opinion. Since September it has driven the account’s growth.', 'se.1': 'Plays', 'se.2': 'Interactions', 'se.3': 'Episodes', 'au.fm': 'Formats', 'au.st': 'Stories', 'au.po': 'Posts', 'vd.h': 'Latest videos', 'vd.r': 'Tap to play', 'vd.open': 'Watch on Instagram', 'r.h': 'Most viewed reels', 'r.h2': 'Last year · plays', 'r.l5': 'Comedy', 'r.cta': 'Watch reels on Instagram', 'lf.h': 'Beauty &amp; lifestyle', 'ex.h': 'Expressive range', 'ex.h2': 'One face, three registers', 'r.l1': '73K likes', 'r.l2': '1.2K comments', 'r.l3': '4.3K likes', 'r.l4': '1.6K likes',
     'cc.note': 'Reels are the top-reach format: 277K views in 90 days.',
     'au.g': 'Gender', 'au.f': 'women', 'au.m': 'men', 'au.a': 'Age', 'au.c': 'Countries', 'au.mx': 'Mexico', 'au.es': 'Spain', 'au.us': 'USA',
     'pi.1': 'Antes de opinar de moda', 'pi.1t': 'A series on fashion history, facts and stories behind the great houses.', 'pi.2': 'Opinion &amp; debate', 'pi.2t': 'Does fashion lead or follow? Industry takes in her own voice.', 'pi.3': 'Film, books &amp; culture', 'pi.3t': 'Reviews and recommendations, from Lorca to cinema, with an actor’s on-camera presence.',
@@ -43,7 +43,7 @@
     'fo.5h': 'Voice', 'fo.5': 'vocal technique, projection and interpretive nuance.', 'fo.f': 'Training',
     'sk.h': 'Skills —<span>additional.</span>', 'sk.1': 'Contemporary dance', 'sk.2': 'Theatre improvisation', 'sk.3': 'Puppetry', 'sk.4': 'Swimming', 'sk.5': 'Modeling',
     'sk.f': 'Available: worldwide', 'sk.q': '“a new artistic awakening”',
-    'ct.k': 'Collaborations · Castings · Campaigns', 'ct.h': 'Let’s talk', 'ct.t': 'Phone', 'ct.m': 'Based in Madrid · Available worldwide', 'ct.back': 'Choose another section ↑'
+    'ct.k': 'Collaborations · Castings · Campaigns', 'ct.h': 'Let’s talk', 'ct.t': 'Phone', 'ct.m': 'Agency: Zerek · Based in Madrid · Available worldwide', 'ag.c': 'Represented by Zerek', 'au.co': 'Colombia', 'ct.back': 'Choose another section ↑'
   };
   const ES = {};
   const nodes = $$('[data-i18n]');
